@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.jenugumpu.app-mergeDebugResources-39:/layout/activity_batch_tracker.xml",
+        "source": "com.jenugumpu.app-main-42:/layout/activity_batch_tracker.xml"
+    },
+    {
+        "merged": "com.jenugumpu.app-mergeDebugResources-39:/layout/activity_signup.xml",
+        "source": "com.jenugumpu.app-main-42:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.jenugumpu.app-mergeDebugResources-39:/layout/activity_stock_view.xml",
+        "source": "com.jenugumpu.app-main-42:/layout/activity_stock_view.xml"
+    },
+    {
+        "merged": "com.jenugumpu.app-mergeDebugResources-39:/layout/activity_profit_calculator.xml",
+        "source": "com.jenugumpu.app-main-42:/layout/activity_profit_calculator.xml"
+    },
+    {
+        "merged": "com.jenugumpu.app-mergeDebugResources-39:/layout/activity_grading.xml",
+        "source": "com.jenugumpu.app-main-42:/layout/activity_grading.xml"
+    },
+    {
+        "merged": "com.jenugumpu.app-mergeDebugResources-39:/layout/activity_main.xml",
+        "source": "com.jenugumpu.app-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.jenugumpu.app-mergeDebugResources-39:/layout/activity_login.xml",
+        "source": "com.jenugumpu.app-main-42:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.jenugumpu.app-mergeDebugResources-39:/layout/activity_harvest_log.xml",
+        "source": "com.jenugumpu.app-main-42:/layout/activity_harvest_log.xml"
+    },
+    {
+        "merged": "com.jenugumpu.app-mergeDebugResources-39:/layout/activity_price_monitor.xml",
+        "source": "com.jenugumpu.app-main-42:/layout/activity_price_monitor.xml"
+    }
+]

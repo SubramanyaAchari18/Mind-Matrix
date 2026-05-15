@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jenu-Gumpu</string>
+    <string name="welcome">Welcome to Jenu-Gumpu</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="harvest_log">Harvest Log</string>
+    <string name="grading_tool">Grading Tool</string>
+    <string name="price_monitor">Price Monitor</string>
+    <string name="stock_view">Collective Stock</string>
+    <string name="profit_calculator">Profit Calculator</string>
+    <string name="batch_tracker">Batch Tracker</string>
+    <string name="date">Date</string>
+    <string name="location">Location</string>
+    <string name="quantity">Quantity (KG)</string>
+    <string name="floral_source">Floral Source</string>
+    <string name="save">Save</string>
+</resources>

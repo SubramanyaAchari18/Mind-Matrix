@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">796921689087</string>
+    <string name="google_api_key" translatable="false">AIzaSyB5GP_YpSS_sKGaeTsK9qhyH2-dYbtXY6I</string>
+    <string name="google_app_id" translatable="false">1:796921689087:android:17a3c15b92153c33c56dca</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyB5GP_YpSS_sKGaeTsK9qhyH2-dYbtXY6I</string>
+    <string name="google_storage_bucket" translatable="false">jenugumpu-b25ef.firebasestorage.app</string>
+    <string name="project_id" translatable="false">jenugumpu-b25ef</string>
+</resources>
